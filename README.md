@@ -23,3 +23,5 @@ OUTPUT_DIR=./out node main.ts
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+Entered for [this make.fun bounty](https://make.fun/bounty/u-bryanphan-the-most-honest-line-in-the-readme-dd1dd7f9).
